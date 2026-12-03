@@ -1278,5 +1278,40 @@
         "categories_empty": 4
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "sites": {
+      "rotakt.ro": {
+        "total": 1115,
+        "in_stock": 732,
+        "out_of_stock": 383,
+        "health_score": 82,
+        "products_with_issues": 200,
+        "missing_description_count": 74,
+        "missing_image_count": 0,
+        "missing_price_count": 0,
+        "missing_brand_count": 12,
+        "low_stock_count": 0,
+        "seo_issues_count": 115,
+        "categories_total": 88,
+        "categories_empty": 3
+      },
+      "micromobilitate.ro": {
+        "total": 98,
+        "in_stock": 57,
+        "out_of_stock": 41,
+        "health_score": 46,
+        "products_with_issues": 53,
+        "missing_description_count": 0,
+        "missing_image_count": 0,
+        "missing_price_count": 0,
+        "missing_brand_count": 8,
+        "low_stock_count": 0,
+        "seo_issues_count": 47,
+        "categories_total": 19,
+        "categories_empty": 4
+      }
+    }
   }
 ]

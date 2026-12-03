@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-10-30T12:42:58.511871+00:00",
-  "date": "2026-10-30",
+  "generated_at": "2026-12-03T06:51:48.024846+00:00",
+  "date": "2026-12-03",
   "sites": {
     "rotakt.ro": {
-      "total": 1110,
-      "in_stock": 738,
-      "out_of_stock": 372,
+      "total": 1115,
+      "in_stock": 732,
+      "out_of_stock": 383,
       "health_score": 82,
-      "products_with_issues": 196,
+      "products_with_issues": 200,
       "checks": {
         "missing_description": [
           {
@@ -681,6 +681,50 @@
         ],
         "low_stock": [],
         "seo_issues": [
+          {
+            "id": 24701,
+            "name": "Despicator de lemne pentru tractor ROTAKT 22T PTO, 22 tone, acționare priză de putere, bușteni 105 cm",
+            "sku": "058336",
+            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-pentru-tractor-rotakt-22t-pto-22-tone-actionare-priza-de-putere-busteni-105-cm/",
+            "issues": [
+              "slug>80"
+            ],
+            "slug": "despicator-de-lemne-pentru-tractor-rotakt-22t-pto-22-tone-actionare-priza-de-putere-busteni-105-cm",
+            "name_chars": 101
+          },
+          {
+            "id": 24690,
+            "name": "Despicator de lemne hidraulic electric ROTAKT RODB-T12T, 12 tone, 2800 W, 230 V, deschidere 52 cm",
+            "sku": "058335",
+            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-hidraulic-electric-rotakt-rodb-t12t-12-tone-2800-w-230-v-deschidere-52-cm/",
+            "issues": [
+              "slug>80"
+            ],
+            "slug": "despicator-de-lemne-hidraulic-electric-rotakt-rodb-t12t-12-tone-2800-w-230-v-deschidere-52-cm",
+            "name_chars": 97
+          },
+          {
+            "id": 24685,
+            "name": "Despicator de lemne cinetic ROTAKT RODB-T8K, 8 tone, 1600 W, 230 V, ciclu rapid de 2 secunde",
+            "sku": "058334",
+            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-cinetic-rotakt-rodb-t8k-8-tone-1600-w-230-v-ciclu-rapid-de-2-secunde/",
+            "issues": [
+              "slug>80"
+            ],
+            "slug": "despicator-de-lemne-cinetic-rotakt-rodb-t8k-8-tone-1600-w-230-v-ciclu-rapid-de-2-secunde",
+            "name_chars": 92
+          },
+          {
+            "id": 24493,
+            "name": "Tocător de vegetație autopropulsat ROTAKT ROTX453, 7 CP, lățime de lucru 45 cm, 36 cuțite basculante",
+            "sku": "058097",
+            "permalink": "https://rotakt.ro/produse/tocator-de-vegetatie-autopropulsat-rotakt-rotx453-7-cp-latime-de-lucru-45-cm-36-cutite-basculante/",
+            "issues": [
+              "slug>80"
+            ],
+            "slug": "tocator-de-vegetatie-autopropulsat-rotakt-rotx453-7-cp-latime-de-lucru-45-cm-36-cutite-basculante",
+            "name_chars": 100
+          },
           {
             "id": 24462,
             "name": "Suport perete cablu încărcare mașini electrice RheidonTech AC200, suport conector Type 2, organizator cablu EV, montaj pe perete, negru",
@@ -1906,14 +1950,20 @@
         ]
       },
       "categories": {
-        "total": 87,
-        "empty_count": 2,
+        "total": 88,
+        "empty_count": 3,
         "empty": [
           {
             "id": 266,
             "name": "Consumabile pompe",
             "slug": "consumabile-pompe",
             "permalink": "https://rotakt.ro/categorie/irigare-si-pompare-apa/consumabile-pompe/"
+          },
+          {
+            "id": 1952,
+            "name": "Pompa transfer lichide",
+            "slug": "pompa-transfer-lichide",
+            "permalink": "https://rotakt.ro/categorie/bricolaj/pompa-transfer-lichide/"
           },
           {
             "id": 1920,
@@ -1934,12 +1984,6 @@
             "name": "Motocultoare și motosape",
             "count": 173,
             "permalink": "https://rotakt.ro/categorie/motocultoare-si-motosape/"
-          },
-          {
-            "id": 1012,
-            "name": "Lichidare",
-            "count": 143,
-            "permalink": "https://rotakt.ro/categorie/lichidare/"
           },
           {
             "id": 283,
@@ -1978,16 +2022,16 @@
             "permalink": "https://rotakt.ro/categorie/irigare-si-pompare-apa/"
           },
           {
+            "id": 278,
+            "name": "Uz casnic și gospodăresc",
+            "count": 49,
+            "permalink": "https://rotakt.ro/categorie/uz-casnic-si-gospodaresc/"
+          },
+          {
             "id": 1285,
             "name": "Piese de schimb",
             "count": 44,
             "permalink": "https://rotakt.ro/categorie/mobilitate/piese-de-schimb/"
-          },
-          {
-            "id": 278,
-            "name": "Uz casnic și gospodăresc",
-            "count": 44,
-            "permalink": "https://rotakt.ro/categorie/uz-casnic-si-gospodaresc/"
           },
           {
             "id": 1420,
@@ -2012,19 +2056,56 @@
             "name": "Echipamente de protecție",
             "count": 36,
             "permalink": "https://rotakt.ro/categorie/bricolaj/echipamente-de-protectie/"
+          },
+          {
+            "id": 248,
+            "name": "Consumabile drujbe",
+            "count": 33,
+            "permalink": "https://rotakt.ro/categorie/drujbe-motoferastraie/consumabile-drujbe/"
           }
         ]
       },
       "diff": {
         "baseline": false,
-        "added": [],
+        "added": [
+          {
+            "id": 24678,
+            "name": "Despicator de lemne hidraulic electric ROTAKT RODB-H8T – 8 tone, 3000 W, 230 V",
+            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-hidraulic-electric-rotakt-rodb-h8t-8-tone-3000-w-230-v/",
+            "sku": "058338"
+          },
+          {
+            "id": 24685,
+            "name": "Despicator de lemne cinetic ROTAKT RODB-T8K, 8 tone, 1600 W, 230 V, ciclu rapid de 2 secunde",
+            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-cinetic-rotakt-rodb-t8k-8-tone-1600-w-230-v-ciclu-rapid-de-2-secunde/",
+            "sku": "058334"
+          },
+          {
+            "id": 24493,
+            "name": "Tocător de vegetație autopropulsat ROTAKT ROTX453, 7 CP, lățime de lucru 45 cm, 36 cuțite basculante",
+            "permalink": "https://rotakt.ro/produse/tocator-de-vegetatie-autopropulsat-rotakt-rotx453-7-cp-latime-de-lucru-45-cm-36-cutite-basculante/",
+            "sku": "058097"
+          },
+          {
+            "id": 24690,
+            "name": "Despicator de lemne hidraulic electric ROTAKT RODB-T12T, 12 tone, 2800 W, 230 V, deschidere 52 cm",
+            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-hidraulic-electric-rotakt-rodb-t12t-12-tone-2800-w-230-v-deschidere-52-cm/",
+            "sku": "058335"
+          },
+          {
+            "id": 24701,
+            "name": "Despicator de lemne pentru tractor ROTAKT 22T PTO, 22 tone, acționare priză de putere, bușteni 105 cm",
+            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-pentru-tractor-rotakt-22t-pto-22-tone-actionare-priza-de-putere-busteni-105-cm/",
+            "sku": "058336"
+          }
+        ],
         "removed": []
       }
     },
     "micromobilitate.ro": {
       "total": 98,
-      "in_stock": 58,
-      "out_of_stock": 40,
+      "in_stock": 57,
+      "out_of_stock": 41,
       "health_score": 46,
       "products_with_issues": 53,
       "checks": {
@@ -2437,14 +2518,14 @@
           },
           {
             "id": 350,
-            "name": "Baterie semitractiune Deep Cycle Xupai 6-DZF-20, 12V 20Ah VRLA GEL pentru scutere si tricicluri electrice",
+            "name": "Baterie semitractiune Deep Cycle Tianneng TNE12-25, 12V 25Ah VRLA GEL pentru scutere si tricicluri electrice",
             "sku": "051463",
             "permalink": "https://micromobilitate.ro/produs/baterie-semitractiune-deep-cycle-xupai-6-dzf-20-12v-20ah-vrla-gel-pentru-scutere-si-tricicluri-electrice/",
             "issues": [
               "slug>80"
             ],
             "slug": "baterie-semitractiune-deep-cycle-xupai-6-dzf-20-12v-20ah-vrla-gel-pentru-scutere-si-tricicluri-electrice",
-            "name_chars": 105
+            "name_chars": 108
           },
           {
             "id": 317,
