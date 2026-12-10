@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T06:51:48.024846+00:00",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-10T00:20:43.444973+00:00",
+  "date": "2026-12-10",
   "sites": {
     "rotakt.ro": {
-      "total": 1115,
-      "in_stock": 732,
-      "out_of_stock": 383,
+      "total": 1118,
+      "in_stock": 733,
+      "out_of_stock": 385,
       "health_score": 82,
-      "products_with_issues": 200,
+      "products_with_issues": 203,
       "checks": {
         "missing_description": [
           {
@@ -607,6 +607,12 @@
         "missing_price": [],
         "missing_brand": [
           {
+            "id": 24873,
+            "name": "Pompă electrică de transfer combustibil ROTAKT U601A, 12 L/min, 4 baterii AA, oprire automată, pentru benzină și motorină",
+            "sku": "057893",
+            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-rotakt-u601a-12-l-min-4-baterii-aa-oprire-automata-pentru-benzina-si-motorina/"
+          },
+          {
             "id": 24394,
             "name": "Set semnalizatoare fata cu LED 12V/5W pentru triciclu electric Nautilus Ultra",
             "sku": "057857",
@@ -681,6 +687,39 @@
         ],
         "low_stock": [],
         "seo_issues": [
+          {
+            "id": 24892,
+            "name": "Pompă electrică de transfer combustibil ROTAKT U103AR, 15 L/min, acumulator 18–20 V, compatibilă Milwaukee M18 / DeWalt DCB, Auto-Stop, 12 V",
+            "sku": "057895",
+            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-rotakt-u103ar-15-l-min-acumulator-18-20-v-compatibila-milwaukee-m18-dewalt-dcb-auto-stop-12-v/",
+            "issues": [
+              "slug>80"
+            ],
+            "slug": "pompa-electrica-de-transfer-combustibil-rotakt-u103ar-15-l-min-acumulator-18-20-v-compatibila-milwaukee-m18-dewalt-dcb-auto-stop-12-v",
+            "name_chars": 140
+          },
+          {
+            "id": 24887,
+            "name": "Pompă electrică de transfer combustibil și lichide ROTAKT U901A, 12 L/min, 4 baterii AA, Auto-Stop",
+            "sku": "057894",
+            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-si-lichide-rotakt-u901a-12-l-min-4-baterii-aa-auto-stop/",
+            "issues": [
+              "slug>80"
+            ],
+            "slug": "pompa-electrica-de-transfer-combustibil-si-lichide-rotakt-u901a-12-l-min-4-baterii-aa-auto-stop",
+            "name_chars": 98
+          },
+          {
+            "id": 24873,
+            "name": "Pompă electrică de transfer combustibil ROTAKT U601A, 12 L/min, 4 baterii AA, oprire automată, pentru benzină și motorină",
+            "sku": "057893",
+            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-rotakt-u601a-12-l-min-4-baterii-aa-oprire-automata-pentru-benzina-si-motorina/",
+            "issues": [
+              "slug>80"
+            ],
+            "slug": "pompa-electrica-de-transfer-combustibil-rotakt-u601a-12-l-min-4-baterii-aa-oprire-automata-pentru-benzina-si-motorina",
+            "name_chars": 121
+          },
           {
             "id": 24701,
             "name": "Despicator de lemne pentru tractor ROTAKT 22T PTO, 22 tone, acționare priză de putere, bușteni 105 cm",
@@ -1951,19 +1990,13 @@
       },
       "categories": {
         "total": 88,
-        "empty_count": 3,
+        "empty_count": 2,
         "empty": [
           {
             "id": 266,
             "name": "Consumabile pompe",
             "slug": "consumabile-pompe",
             "permalink": "https://rotakt.ro/categorie/irigare-si-pompare-apa/consumabile-pompe/"
-          },
-          {
-            "id": 1952,
-            "name": "Pompa transfer lichide",
-            "slug": "pompa-transfer-lichide",
-            "permalink": "https://rotakt.ro/categorie/bricolaj/pompa-transfer-lichide/"
           },
           {
             "id": 1920,
@@ -1994,7 +2027,7 @@
           {
             "id": 271,
             "name": "Bricolaj",
-            "count": 96,
+            "count": 99,
             "permalink": "https://rotakt.ro/categorie/bricolaj/"
           },
           {
@@ -2069,34 +2102,22 @@
         "baseline": false,
         "added": [
           {
-            "id": 24678,
-            "name": "Despicator de lemne hidraulic electric ROTAKT RODB-H8T – 8 tone, 3000 W, 230 V",
-            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-hidraulic-electric-rotakt-rodb-h8t-8-tone-3000-w-230-v/",
-            "sku": "058338"
+            "id": 24873,
+            "name": "Pompă electrică de transfer combustibil ROTAKT U601A, 12 L/min, 4 baterii AA, oprire automată, pentru benzină și motorină",
+            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-rotakt-u601a-12-l-min-4-baterii-aa-oprire-automata-pentru-benzina-si-motorina/",
+            "sku": "057893"
           },
           {
-            "id": 24685,
-            "name": "Despicator de lemne cinetic ROTAKT RODB-T8K, 8 tone, 1600 W, 230 V, ciclu rapid de 2 secunde",
-            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-cinetic-rotakt-rodb-t8k-8-tone-1600-w-230-v-ciclu-rapid-de-2-secunde/",
-            "sku": "058334"
+            "id": 24892,
+            "name": "Pompă electrică de transfer combustibil ROTAKT U103AR, 15 L/min, acumulator 18–20 V, compatibilă Milwaukee M18 / DeWalt DCB, Auto-Stop, 12 V",
+            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-rotakt-u103ar-15-l-min-acumulator-18-20-v-compatibila-milwaukee-m18-dewalt-dcb-auto-stop-12-v/",
+            "sku": "057895"
           },
           {
-            "id": 24493,
-            "name": "Tocător de vegetație autopropulsat ROTAKT ROTX453, 7 CP, lățime de lucru 45 cm, 36 cuțite basculante",
-            "permalink": "https://rotakt.ro/produse/tocator-de-vegetatie-autopropulsat-rotakt-rotx453-7-cp-latime-de-lucru-45-cm-36-cutite-basculante/",
-            "sku": "058097"
-          },
-          {
-            "id": 24690,
-            "name": "Despicator de lemne hidraulic electric ROTAKT RODB-T12T, 12 tone, 2800 W, 230 V, deschidere 52 cm",
-            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-hidraulic-electric-rotakt-rodb-t12t-12-tone-2800-w-230-v-deschidere-52-cm/",
-            "sku": "058335"
-          },
-          {
-            "id": 24701,
-            "name": "Despicator de lemne pentru tractor ROTAKT 22T PTO, 22 tone, acționare priză de putere, bușteni 105 cm",
-            "permalink": "https://rotakt.ro/produse/despicator-de-lemne-pentru-tractor-rotakt-22t-pto-22-tone-actionare-priza-de-putere-busteni-105-cm/",
-            "sku": "058336"
+            "id": 24887,
+            "name": "Pompă electrică de transfer combustibil și lichide ROTAKT U901A, 12 L/min, 4 baterii AA, Auto-Stop",
+            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-si-lichide-rotakt-u901a-12-l-min-4-baterii-aa-auto-stop/",
+            "sku": "057894"
           }
         ],
         "removed": []
@@ -2104,8 +2125,8 @@
     },
     "micromobilitate.ro": {
       "total": 98,
-      "in_stock": 57,
-      "out_of_stock": 41,
+      "in_stock": 58,
+      "out_of_stock": 40,
       "health_score": 46,
       "products_with_issues": 53,
       "checks": {
