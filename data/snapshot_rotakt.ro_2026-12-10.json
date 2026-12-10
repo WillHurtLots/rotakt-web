@@ -1,11 +1,11 @@
 {
   "site": "rotakt.ro",
   "date": "2026-12-10",
-  "fetched_at": "2026-12-10T00:20:37.203012+00:00",
+  "fetched_at": "2026-12-10T13:39:37.175777+00:00",
   "analysis": {
     "total": 1118,
-    "in_stock": 733,
-    "out_of_stock": 385,
+    "in_stock": 734,
+    "out_of_stock": 384,
     "products_with_issues": 203,
     "health_score": 82,
     "checks": {
@@ -5084,8 +5084,8 @@
     },
     {
       "id": 20363,
-      "name": "Scuter Motor Electric Cruiser Alb",
-      "sku": "055405",
+      "name": "Scuter Motor Electric Cruiser Rosu",
+      "sku": "055402",
       "permalink": "https://rotakt.ro/produse/rotakt-cruiser-scuter-electric-1500w-2-locuri-25-km-h-2/"
     },
     {

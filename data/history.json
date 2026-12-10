@@ -1319,8 +1319,8 @@
     "sites": {
       "rotakt.ro": {
         "total": 1118,
-        "in_stock": 733,
-        "out_of_stock": 385,
+        "in_stock": 734,
+        "out_of_stock": 384,
         "health_score": 82,
         "products_with_issues": 203,
         "missing_description_count": 74,
