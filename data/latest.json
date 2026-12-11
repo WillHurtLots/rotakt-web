@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T13:39:43.998044+00:00",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-11T14:11:03.996734+00:00",
+  "date": "2026-12-11",
   "sites": {
     "rotakt.ro": {
       "total": 1118,
-      "in_stock": 734,
-      "out_of_stock": 384,
+      "in_stock": 736,
+      "out_of_stock": 382,
       "health_score": 82,
       "products_with_issues": 203,
       "checks": {
@@ -2100,26 +2100,7 @@
       },
       "diff": {
         "baseline": false,
-        "added": [
-          {
-            "id": 24873,
-            "name": "Pompă electrică de transfer combustibil ROTAKT U601A, 12 L/min, 4 baterii AA, oprire automată, pentru benzină și motorină",
-            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-rotakt-u601a-12-l-min-4-baterii-aa-oprire-automata-pentru-benzina-si-motorina/",
-            "sku": "057893"
-          },
-          {
-            "id": 24892,
-            "name": "Pompă electrică de transfer combustibil ROTAKT U103AR, 15 L/min, acumulator 18–20 V, compatibilă Milwaukee M18 / DeWalt DCB, Auto-Stop, 12 V",
-            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-rotakt-u103ar-15-l-min-acumulator-18-20-v-compatibila-milwaukee-m18-dewalt-dcb-auto-stop-12-v/",
-            "sku": "057895"
-          },
-          {
-            "id": 24887,
-            "name": "Pompă electrică de transfer combustibil și lichide ROTAKT U901A, 12 L/min, 4 baterii AA, Auto-Stop",
-            "permalink": "https://rotakt.ro/produse/pompa-electrica-de-transfer-combustibil-si-lichide-rotakt-u901a-12-l-min-4-baterii-aa-auto-stop/",
-            "sku": "057894"
-          }
-        ],
+        "added": [],
         "removed": []
       }
     },
