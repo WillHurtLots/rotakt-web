@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T14:04:36.043475+00:00",
-  "date": "2026-12-12",
+  "generated_at": "2026-12-13T12:20:29.740038+00:00",
+  "date": "2026-12-13",
   "sites": {
     "rotakt.ro": {
       "total": 1118,
-      "in_stock": 737,
-      "out_of_stock": 381,
+      "in_stock": 739,
+      "out_of_stock": 379,
       "health_score": 82,
       "products_with_issues": 203,
       "checks": {
