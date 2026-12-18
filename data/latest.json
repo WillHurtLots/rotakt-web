@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T11:26:26.847522+00:00",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-18T06:21:49.914690+00:00",
+  "date": "2026-12-18",
   "sites": {
     "rotakt.ro": {
       "total": 1118,
-      "in_stock": 738,
-      "out_of_stock": 380,
+      "in_stock": 733,
+      "out_of_stock": 385,
       "health_score": 82,
       "products_with_issues": 203,
       "checks": {
@@ -1868,12 +1868,11 @@
             "id": 3813,
             "name": "Despicator de Bușteni ROTAKT VLS16TS‑PTO, Atasabil Priză de Putere Tractor, Forță Despicare 16T",
             "sku": "033398",
-            "permalink": "https://rotakt.ro/produse/despicator-de-busteni-rotakt-vls16ts%e2%80%91pto-atasabil-priza-de-putere-tractor/",
+            "permalink": "https://rotakt.ro/produse/despicator-de-busteni-rotakt-vls16ts-pto-atasabil-priza-de-putere-tractor-forta-despicare-16t/",
             "issues": [
-              "slug>80",
-              "slug-non-canonical"
+              "slug>80"
             ],
-            "slug": "despicator-de-busteni-rotakt-vls16ts%e2%80%91pto-atasabil-priza-de-putere-tractor",
+            "slug": "despicator-de-busteni-rotakt-vls16ts-pto-atasabil-priza-de-putere-tractor-forta-despicare-16t",
             "name_chars": 95
           },
           {
