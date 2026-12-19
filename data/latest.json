@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T06:21:49.914690+00:00",
-  "date": "2026-12-18",
+  "generated_at": "2026-12-19T04:26:43.799733+00:00",
+  "date": "2026-12-19",
   "sites": {
     "rotakt.ro": {
-      "total": 1118,
-      "in_stock": 733,
-      "out_of_stock": 385,
+      "total": 1121,
+      "in_stock": 738,
+      "out_of_stock": 383,
       "health_score": 82,
-      "products_with_issues": 203,
+      "products_with_issues": 204,
       "checks": {
         "missing_description": [
           {
@@ -1645,6 +1645,17 @@
             "name_chars": 147
           },
           {
+            "id": 12366,
+            "name": "Triciclu Electric Liberia 1400w 25km/h autonomie pana la 35km",
+            "sku": "054986",
+            "permalink": "https://rotakt.ro/produse/triciclu-electric-rotakt-liberia-1400w-25-km-h-autonomie-48-km-baterie-plumb-acid-60v-20ah-greutate-maxima-292-kg/",
+            "issues": [
+              "slug>80"
+            ],
+            "slug": "triciclu-electric-rotakt-liberia-1400w-25-km-h-autonomie-48-km-baterie-plumb-acid-60v-20ah-greutate-maxima-292-kg",
+            "name_chars": 61
+          },
+          {
             "id": 12377,
             "name": "Triciclu electric Rotakt Senior motor 1000w viteza 25km/h autonomie pana la 62km, fara permis",
             "sku": "054939",
@@ -2020,7 +2031,7 @@
           {
             "id": 283,
             "name": "Mobilitate",
-            "count": 106,
+            "count": 107,
             "permalink": "https://rotakt.ro/categorie/mobilitate/"
           },
           {
@@ -2056,7 +2067,7 @@
           {
             "id": 278,
             "name": "Uz casnic și gospodăresc",
-            "count": 49,
+            "count": 51,
             "permalink": "https://rotakt.ro/categorie/uz-casnic-si-gospodaresc/"
           },
           {
@@ -2099,7 +2110,26 @@
       },
       "diff": {
         "baseline": false,
-        "added": [],
+        "added": [
+          {
+            "id": 24969,
+            "name": "Răzătoare electrică de legume ROTAKT ROTVG-1 – 1 HP, minimum 500 kg/h, 230 V",
+            "permalink": "https://rotakt.ro/produse/razatoare-electrica-de-legume-rotakt-rotvg-1-1-hp-minimum-500-kg-h-230-v/",
+            "sku": "058616"
+          },
+          {
+            "id": 24957,
+            "name": "Granulator de furaje ROTAKT ROPL120/3 – (Presă de peleți)",
+            "permalink": "https://rotakt.ro/produse/granulator-de-furaje-rotakt-ropl120-3-presa-de-peleti/",
+            "sku": "035392"
+          },
+          {
+            "id": 12366,
+            "name": "Triciclu Electric Liberia 1400w 25km/h autonomie pana la 35km",
+            "permalink": "https://rotakt.ro/produse/triciclu-electric-rotakt-liberia-1400w-25-km-h-autonomie-48-km-baterie-plumb-acid-60v-20ah-greutate-maxima-292-kg/",
+            "sku": "054986"
+          }
+        ],
         "removed": []
       }
     },
