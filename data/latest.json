@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T04:41:00.001934+00:00",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22T05:57:42.150232+00:00",
+  "date": "2026-12-22",
   "sites": {
     "rotakt.ro": {
-      "total": 1121,
-      "in_stock": 740,
+      "total": 1122,
+      "in_stock": 741,
       "out_of_stock": 381,
       "health_score": 82,
       "products_with_issues": 204,
@@ -2031,7 +2031,7 @@
           {
             "id": 283,
             "name": "Mobilitate",
-            "count": 107,
+            "count": 108,
             "permalink": "https://rotakt.ro/categorie/mobilitate/"
           },
           {
@@ -2110,7 +2110,14 @@
       },
       "diff": {
         "baseline": false,
-        "added": [],
+        "added": [
+          {
+            "id": 24987,
+            "name": "Triciclu Transport Marfa Electric Nautilus Rosu",
+            "permalink": "https://rotakt.ro/produse/triciclu-transport-marfa-electric-nautilus-rosu/",
+            "sku": "054911"
+          }
+        ],
         "removed": []
       }
     },
