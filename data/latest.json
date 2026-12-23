@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T05:57:42.150232+00:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T06:22:20.499518+00:00",
+  "date": "2026-12-23",
   "sites": {
     "rotakt.ro": {
-      "total": 1122,
-      "in_stock": 741,
-      "out_of_stock": 381,
+      "total": 1123,
+      "in_stock": 745,
+      "out_of_stock": 378,
       "health_score": 82,
-      "products_with_issues": 204,
+      "products_with_issues": 205,
       "checks": {
         "missing_description": [
           {
@@ -606,6 +606,12 @@
         "missing_image": [],
         "missing_price": [],
         "missing_brand": [
+          {
+            "id": 24996,
+            "name": "Motor electric cu magneti permanenti pentru tricicluri 60V 1000W la 1400 rot/min",
+            "sku": "055961",
+            "permalink": "https://rotakt.ro/produse/motor-electric-cu-magneti-permanenti-pentru-tricicluri-60v-1000w-la-1400-rot-min/"
+          },
           {
             "id": 24873,
             "name": "Pompă electrică de transfer combustibil ROTAKT U601A, 12 L/min, 4 baterii AA, oprire automată, pentru benzină și motorină",
@@ -2031,7 +2037,7 @@
           {
             "id": 283,
             "name": "Mobilitate",
-            "count": 108,
+            "count": 109,
             "permalink": "https://rotakt.ro/categorie/mobilitate/"
           },
           {
@@ -2073,7 +2079,7 @@
           {
             "id": 1285,
             "name": "Piese de schimb",
-            "count": 44,
+            "count": 45,
             "permalink": "https://rotakt.ro/categorie/mobilitate/piese-de-schimb/"
           },
           {
@@ -2112,10 +2118,10 @@
         "baseline": false,
         "added": [
           {
-            "id": 24987,
-            "name": "Triciclu Transport Marfa Electric Nautilus Rosu",
-            "permalink": "https://rotakt.ro/produse/triciclu-transport-marfa-electric-nautilus-rosu/",
-            "sku": "054911"
+            "id": 24996,
+            "name": "Motor electric cu magneti permanenti pentru tricicluri 60V 1000W la 1400 rot/min",
+            "permalink": "https://rotakt.ro/produse/motor-electric-cu-magneti-permanenti-pentru-tricicluri-60v-1000w-la-1400-rot-min/",
+            "sku": "055961"
           }
         ],
         "removed": []
@@ -2123,8 +2129,8 @@
     },
     "micromobilitate.ro": {
       "total": 98,
-      "in_stock": 58,
-      "out_of_stock": 40,
+      "in_stock": 57,
+      "out_of_stock": 41,
       "health_score": 46,
       "products_with_issues": 53,
       "checks": {
