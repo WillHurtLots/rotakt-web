@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T06:22:20.499518+00:00",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T05:23:34.189807+00:00",
+  "date": "2026-12-24",
   "sites": {
     "rotakt.ro": {
-      "total": 1123,
-      "in_stock": 745,
-      "out_of_stock": 378,
-      "health_score": 82,
-      "products_with_issues": 205,
+      "total": 1127,
+      "in_stock": 746,
+      "out_of_stock": 381,
+      "health_score": 81,
+      "products_with_issues": 209,
       "checks": {
         "missing_description": [
           {
@@ -606,6 +606,30 @@
         "missing_image": [],
         "missing_price": [],
         "missing_brand": [
+          {
+            "id": 25055,
+            "name": "Aripa spate-dreapta din tabla pentru tricicluri electrice",
+            "sku": "049565",
+            "permalink": "https://rotakt.ro/produse/aripa-spate-dreapta-din-tabla-pentru-tricicluri-electrice/"
+          },
+          {
+            "id": 25008,
+            "name": "Set amortizoare hidraulice si arc pentru tricicluri electrice",
+            "sku": "049552",
+            "permalink": "https://rotakt.ro/produse/set-amortizoare-hidraulice-si-arc-pentru-tricicluri-electrice/"
+          },
+          {
+            "id": 25003,
+            "name": "Amortizor hidraulic fata-stanga pentru triciclu electric",
+            "sku": "058510",
+            "permalink": "https://rotakt.ro/produse/amortizor-hidraulic-fata-stanga-pentru-triciclu-electric/"
+          },
+          {
+            "id": 25001,
+            "name": "Amortizor hidraulic fata-dreapta pentru triciclu electric",
+            "sku": "058509",
+            "permalink": "https://rotakt.ro/produse/amortizor-hidraulic-fata-dreapta-pentru-triciclu-electric/"
+          },
           {
             "id": 24996,
             "name": "Motor electric cu magneti permanenti pentru tricicluri 60V 1000W la 1400 rot/min",
@@ -2037,7 +2061,7 @@
           {
             "id": 283,
             "name": "Mobilitate",
-            "count": 109,
+            "count": 113,
             "permalink": "https://rotakt.ro/categorie/mobilitate/"
           },
           {
@@ -2079,7 +2103,7 @@
           {
             "id": 1285,
             "name": "Piese de schimb",
-            "count": 45,
+            "count": 49,
             "permalink": "https://rotakt.ro/categorie/mobilitate/piese-de-schimb/"
           },
           {
@@ -2118,10 +2142,28 @@
         "baseline": false,
         "added": [
           {
-            "id": 24996,
-            "name": "Motor electric cu magneti permanenti pentru tricicluri 60V 1000W la 1400 rot/min",
-            "permalink": "https://rotakt.ro/produse/motor-electric-cu-magneti-permanenti-pentru-tricicluri-60v-1000w-la-1400-rot-min/",
-            "sku": "055961"
+            "id": 25008,
+            "name": "Set amortizoare hidraulice si arc pentru tricicluri electrice",
+            "permalink": "https://rotakt.ro/produse/set-amortizoare-hidraulice-si-arc-pentru-tricicluri-electrice/",
+            "sku": "049552"
+          },
+          {
+            "id": 25001,
+            "name": "Amortizor hidraulic fata-dreapta pentru triciclu electric",
+            "permalink": "https://rotakt.ro/produse/amortizor-hidraulic-fata-dreapta-pentru-triciclu-electric/",
+            "sku": "058509"
+          },
+          {
+            "id": 25003,
+            "name": "Amortizor hidraulic fata-stanga pentru triciclu electric",
+            "permalink": "https://rotakt.ro/produse/amortizor-hidraulic-fata-stanga-pentru-triciclu-electric/",
+            "sku": "058510"
+          },
+          {
+            "id": 25055,
+            "name": "Aripa spate-dreapta din tabla pentru tricicluri electrice",
+            "permalink": "https://rotakt.ro/produse/aripa-spate-dreapta-din-tabla-pentru-tricicluri-electrice/",
+            "sku": "049565"
           }
         ],
         "removed": []

@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T06:22:20.507523+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:23:34.195807+00:00",
   "sites": {
     "rotakt.ro": {
       "missing_description": 74,
       "missing_image": 0,
       "missing_price": 0,
-      "missing_brand": 14,
+      "missing_brand": 18,
       "low_stock": 0,
       "seo_issues": 119,
       "empty_categories": 2,
-      "added_today": 1,
+      "added_today": 4,
       "removed_today": 0
     },
     "micromobilitate.ro": {
@@ -25,5 +25,5 @@
       "removed_today": 0
     }
   },
-  "total_alerts": 268
+  "total_alerts": 272
 }
