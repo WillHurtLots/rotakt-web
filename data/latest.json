@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T05:23:34.189807+00:00",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-29T06:53:21.000775+00:00",
+  "date": "2026-12-29",
   "sites": {
     "rotakt.ro": {
       "total": 1127,
-      "in_stock": 746,
-      "out_of_stock": 381,
+      "in_stock": 754,
+      "out_of_stock": 373,
       "health_score": 81,
       "products_with_issues": 209,
       "checks": {
@@ -2140,32 +2140,7 @@
       },
       "diff": {
         "baseline": false,
-        "added": [
-          {
-            "id": 25008,
-            "name": "Set amortizoare hidraulice si arc pentru tricicluri electrice",
-            "permalink": "https://rotakt.ro/produse/set-amortizoare-hidraulice-si-arc-pentru-tricicluri-electrice/",
-            "sku": "049552"
-          },
-          {
-            "id": 25001,
-            "name": "Amortizor hidraulic fata-dreapta pentru triciclu electric",
-            "permalink": "https://rotakt.ro/produse/amortizor-hidraulic-fata-dreapta-pentru-triciclu-electric/",
-            "sku": "058509"
-          },
-          {
-            "id": 25003,
-            "name": "Amortizor hidraulic fata-stanga pentru triciclu electric",
-            "permalink": "https://rotakt.ro/produse/amortizor-hidraulic-fata-stanga-pentru-triciclu-electric/",
-            "sku": "058510"
-          },
-          {
-            "id": 25055,
-            "name": "Aripa spate-dreapta din tabla pentru tricicluri electrice",
-            "permalink": "https://rotakt.ro/produse/aripa-spate-dreapta-din-tabla-pentru-tricicluri-electrice/",
-            "sku": "049565"
-          }
-        ],
+        "added": [],
         "removed": []
       }
     },
