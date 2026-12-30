@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T06:53:21.000775+00:00",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30T05:31:27.337911+00:00",
+  "date": "2026-12-30",
   "sites": {
     "rotakt.ro": {
       "total": 1127,
-      "in_stock": 754,
-      "out_of_stock": 373,
+      "in_stock": 755,
+      "out_of_stock": 372,
       "health_score": 81,
-      "products_with_issues": 209,
+      "products_with_issues": 210,
       "checks": {
         "missing_description": [
           {
@@ -606,6 +606,12 @@
         "missing_image": [],
         "missing_price": [],
         "missing_brand": [
+          {
+            "id": 25164,
+            "name": "Set Greutati pentru rotii MF400 2x16KG",
+            "sku": "053096",
+            "permalink": "https://rotakt.ro/produse/set-greutati-pentru-rotii-mf400-2x16kg/"
+          },
           {
             "id": 25055,
             "name": "Aripa spate-dreapta din tabla pentru tricicluri electrice",
@@ -2030,13 +2036,19 @@
       },
       "categories": {
         "total": 88,
-        "empty_count": 2,
+        "empty_count": 3,
         "empty": [
           {
             "id": 266,
             "name": "Consumabile pompe",
             "slug": "consumabile-pompe",
             "permalink": "https://rotakt.ro/categorie/irigare-si-pompare-apa/consumabile-pompe/"
+          },
+          {
+            "id": 1012,
+            "name": "Lichidare",
+            "slug": "lichidare",
+            "permalink": "https://rotakt.ro/categorie/lichidare/"
           },
           {
             "id": 1920,
@@ -2055,7 +2067,7 @@
           {
             "id": 231,
             "name": "Motocultoare și motosape",
-            "count": 173,
+            "count": 174,
             "permalink": "https://rotakt.ro/categorie/motocultoare-si-motosape/"
           },
           {
@@ -2140,8 +2152,22 @@
       },
       "diff": {
         "baseline": false,
-        "added": [],
-        "removed": []
+        "added": [
+          {
+            "id": 25164,
+            "name": "Set Greutati pentru rotii MF400 2x16KG",
+            "permalink": "https://rotakt.ro/produse/set-greutati-pentru-rotii-mf400-2x16kg/",
+            "sku": "053096"
+          }
+        ],
+        "removed": [
+          {
+            "id": 13732,
+            "name": "Motofoarfeca ECHO HCS-3810ES Profesionala (100% Japan) (lama cu deflector)",
+            "permalink": "https://rotakt.ro/produse/motofoarfeca-echo-hcs-3810es-profesionala-100-japan-lama-cu-deflector/",
+            "sku": "041841"
+          }
+        ]
       }
     },
     "micromobilitate.ro": {
